@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-#### I'm a Lead Cybersecurity Engineer at [**Target**](https://www.target.com/) and graduate of the University of British Columbia
+#### I'm a Lead Software Engineer | Guest Authentication at [**Target**](https://www.target.com/)
 
 ##### Bio
 - :bookmark_tabs: &nbsp; https://resume.nickpeterson.me/
