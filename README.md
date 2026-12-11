@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-#### I'm a Lead Software Engineer | Guest Authentication at [**Target**](https://www.target.com/)
+#### Lead Software Engineer | Guest Authentication at [**Target**](https://www.target.com/)
 
 ##### Bio
 - :bookmark_tabs: &nbsp; https://resume.nickpeterson.me/
