@@ -5,7 +5,6 @@
 ##### Bio
 - :bookmark_tabs: &nbsp; https://resume.nickpeterson.me/
 - 😄 &nbsp; Pronouns: He/Him/His
-- 🌱 &nbsp; Enabling secure and safe Agentic Commerce.
 - :goggles: &nbsp; I love to Ski, Paddle, Bike, and Run
 - 📫 &nbsp; Reach me: [nick.peterson@target.com](mailto:nick.peterson@target.com)
 
